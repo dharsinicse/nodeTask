@@ -1,0 +1,447 @@
+[2026-05-12 14:45:30] info: Server started successfully
+[2026-05-12 14:45:30] error: Test error log
+[2026-05-12 15:13:39] info: Server started successfully
+[2026-05-12 15:13:39] error: Test error log
+[2026-05-12 15:45:29] info: Server running on port 3000
+[2026-05-13 09:18:54] info: Server running on port 3000
+[2026-05-13 09:35:01] info: Server running on port 3000
+[2026-05-13 09:41:25] info: Server running on port 3000
+[2026-05-13 09:46:06] info: Server running on port 3000
+[2026-05-13 09:54:51] info: Server running on port 3000
+[2026-05-13 09:58:43] info: Server running on port 3000
+[2026-05-13 10:07:36] info: Server running on port 3000
+[2026-05-13 10:12:44] info: Server running on port 3000
+[2026-05-13 10:13:39] info: Server running on port 3000
+[2026-05-13 10:23:47] info: Server running on port 3000
+[2026-05-13 10:37:46] info: Server running on port 3000
+[2026-05-13 10:40:55] info: Server running on port 3000
+[2026-05-13 10:44:20] info: Server running on port 3000
+[2026-05-13 14:35:59] info: Server running on port 3000
+[2026-05-13 14:36:54] info: User signup successful
+[2026-05-13 14:36:56] info: Server running on port 3000
+[2026-05-13 14:37:41] info: Login successful
+[2026-05-13 15:30:27] info: Server running on port 3000
+[2026-05-13 15:41:46] info: Book added successfully
+[2026-05-13 15:43:15] info: Login successful
+[2026-05-13 15:45:05] info: Book added successfully
+[2026-05-13 15:45:07] info: Server running on port 3000
+[2026-05-13 15:45:30] info: Book added successfully
+[2026-05-13 15:45:32] info: Server running on port 3000
+[2026-05-13 15:45:35] info: Book added successfully
+[2026-05-13 15:45:36] info: Server running on port 3000
+[2026-05-13 15:46:11] info: Book added successfully
+[2026-05-13 15:46:13] info: Server running on port 3000
+[2026-05-13 15:52:48] info: Server running on port 3000
+[2026-05-13 15:54:51] info: Server running on port 3000
+[2026-05-14 06:35:51] info: Server running on port 3000
+[2026-05-14 06:36:13] info: Server running on port 3000
+[2026-05-14 06:40:32] info: Server running on port 3000
+[2026-05-14 06:45:15] info: Server running on port 3000
+[2026-05-14 06:45:35] info: Server running on port 3000
+[2026-05-14 06:45:55] info: Server running on port 3000
+[2026-05-14 06:53:05] info: User signup successful
+[2026-05-14 06:53:08] info: Server running on port 3000
+[2026-05-14 06:53:45] info: Login successful
+[2026-05-14 06:58:04] info: Server running on port 3000
+[2026-05-14 06:58:46] info: Server running on port 3000
+[2026-05-14 07:03:29] info: Book added successfully
+[2026-05-14 07:03:32] info: Server running on port 3000
+[2026-05-14 07:03:59] info: Book deleted: 1778667330574
+[2026-05-14 07:04:02] info: Server running on port 3000
+[2026-05-14 07:04:04] info: Book deleted: 1778667305886
+[2026-05-14 07:04:06] info: Server running on port 3000
+[2026-05-14 07:04:26] info: Book updated: 1778667371852
+[2026-05-14 07:04:29] info: Server running on port 3000
+[2026-05-14 07:04:35] info: Book deleted: 1778667335211
+[2026-05-14 07:04:37] info: Server running on port 3000
+[2026-05-14 07:07:45] info: Server running on port 3000
+[2026-05-14 07:07:48] info: Server running on port 3000
+[2026-05-14 08:56:13] info: Server running on port 3000
+[2026-05-14 08:56:57] info: User signup successful
+[2026-05-14 08:56:59] info: Server running on port 3000
+[2026-05-14 08:57:14] info: Login successful
+[2026-05-14 08:57:43] info: Book added successfully
+[2026-05-14 08:57:45] info: Server running on port 3000
+[2026-05-14 08:59:16] info: Login successful
+[2026-05-14 09:00:16] info: User signup successful
+[2026-05-14 09:00:17] info: Server running on port 3000
+[2026-05-14 09:00:38] info: Login successful
+[2026-05-14 10:57:07] info: Login successful
+[2026-05-14 11:01:11] info: Server running on port 3000
+[2026-05-14 11:03:41] info: Server running on port 3000
+[2026-05-14 11:18:17] info: User signup successful
+[2026-05-14 11:18:19] info: Server running on port 3000
+[2026-05-14 11:18:33] info: Login successful
+[2026-05-14 11:18:58] info: Book added successfully
+[2026-05-14 11:19:00] info: Server running on port 3000
+[2026-05-14 11:48:05] info: Login successful
+[2026-05-14 12:08:45] info: User signup successful
+[2026-05-14 12:08:47] info: Server running on port 3000
+[2026-05-14 12:19:51] info: Server running on port 3000
+[2026-05-14 12:20:01] info: Server running on port 3000
+[2026-05-14 14:27:08] info: Server running on port 3000
+[2026-05-14 14:27:43] info: User signup successful
+[2026-05-14 14:27:44] info: Server running on port 3000
+[2026-05-14 14:28:08] info: Login successful
+[2026-05-14 14:28:36] info: User signup successful
+[2026-05-14 14:28:38] info: Server running on port 3000
+[2026-05-14 14:33:28] info: Server running on port 3000
+[2026-05-14 14:33:54] info: User signup successful
+[2026-05-14 14:33:55] info: Server running on port 3000
+[2026-05-14 14:34:44] info: Login successful
+[2026-05-14 14:44:46] info: User signup successful
+[2026-05-14 14:44:48] info: Server running on port 3000
+[2026-05-14 14:45:18] info: Login successful
+[2026-05-14 14:45:54] info: User signup successful
+[2026-05-14 14:45:56] info: Server running on port 3000
+[2026-05-14 14:50:59] info: Server running on port 3000
+[2026-05-14 15:04:40] info: Server running on port 3000
+[2026-05-14 15:05:12] info: User signup successful
+[2026-05-14 15:05:13] info: Server running on port 3000
+[2026-05-14 15:05:39] info: Login successful
+[2026-05-14 15:05:58] info: Login successful
+[2026-05-14 16:11:33] info: Server running on port 3000
+[2026-05-14 16:12:16] info: Server running on port 3000
+[2026-05-15 08:56:32] info: Server running on port 3000
+[2026-05-15 08:58:02] info: User signup successful
+[2026-05-15 08:58:04] info: Server running on port 3000
+[2026-05-15 08:58:28] info: Login successful
+[2026-05-15 08:58:55] info: Login successful
+[2026-05-15 08:59:40] info: User signup successful
+[2026-05-15 08:59:42] info: Server running on port 3000
+[2026-05-15 08:59:58] info: Login successful
+[2026-05-15 09:03:40] info: User signup successful
+[2026-05-15 09:03:42] info: Server running on port 3000
+[2026-05-15 09:04:06] info: Login successful
+[2026-05-15 14:31:36] info: Server running on port 3000
+[2026-05-15 14:32:30] info: Server running on port 3000
+[2026-05-15 14:33:01] info: Server running on port 3000
+[2026-05-15 14:33:04] info: Server running on port 3000
+[2026-05-15 14:34:04] info: Server running on port 3000
+[2026-05-15 14:37:56] info: Server running on port 3000
+[2026-05-15 14:39:43] info: Server running on port 3000
+[2026-05-15 14:40:49] info: Server running on port 3000
+[2026-05-15 14:46:15] info: Server running on port 3000
+[2026-05-15 14:46:32] info: Server running on port 3000
+[2026-05-15 14:47:25] info: Server running on port 3000
+[2026-05-15 15:13:10] info: Server running on port 3000
+[2026-05-15 15:14:06] info: Server running on port 3000
+[2026-05-15 15:20:56] info: Server running on port 3000
+[2026-05-15 15:28:48] info: Server running on port 3000
+[2026-05-15 15:29:07] info: Server running on port 3000
+[2026-05-15 15:30:37] info: User signup successful
+[2026-05-15 15:30:39] info: Server running on port 3000
+[2026-05-15 15:31:33] info: Login successful
+[2026-05-15 15:34:51] info: Login successful
+[2026-05-15 15:35:01] info: Book added successfully
+[2026-05-15 15:35:14] info: Book added successfully
+[2026-05-15 15:35:17] info: Server running on port 3000
+[2026-05-15 15:39:24] info: Server running on port 3000
+[2026-05-15 15:40:02] info: User signup successful
+[2026-05-15 15:40:04] info: Server running on port 3000
+[2026-05-15 15:40:30] info: Login successful
+[2026-05-15 15:40:50] info: Login successful
+[2026-05-15 15:41:03] info: Book added successfully
+[2026-05-15 15:41:05] info: Server running on port 3000
+[2026-05-15 15:41:11] info: Book deleted: 1778839514851
+[2026-05-15 15:41:12] info: Server running on port 3000
+[2026-05-15 15:41:24] info: Book deleted: 1778722409976
+[2026-05-15 15:41:26] info: Server running on port 3000
+[2026-05-15 15:41:29] info: Book deleted: 1778560667072
+[2026-05-15 15:41:30] info: Server running on port 3000
+[2026-05-15 15:41:53] info: Book updated: 1778839501017
+[2026-05-15 15:41:55] info: Server running on port 3000
+[2026-05-15 16:01:27] info: Server running on port 3000
+[2026-05-15 16:01:46] info: Server running on port 3000
+[2026-05-15 21:26:02] info: Server running on port 3000
+[2026-05-15 21:27:13] info: User signup successful
+[2026-05-15 21:27:15] info: Server running on port 3000
+[2026-05-15 21:27:31] info: Login successful
+[2026-05-15 21:28:14] info: Login successful
+[2026-05-15 21:28:38] info: Login successful
+[2026-05-15 21:29:33] info: Role updated for user 1778729217252
+[2026-05-15 21:29:35] info: Server running on port 3000
+[2026-05-15 21:30:30] info: Login successful
+[2026-05-15 23:07:33] info: Server running on port 3000
+[2026-05-15 23:08:39] info: Server running on port 3000
+[2026-05-15 23:09:14] info: Server running on port 3000
+[2026-05-15 23:11:44] info: Server running on port 3000
+[2026-05-15 23:12:46] info: Server running on port 3000
+[2026-05-15 23:13:02] info: Server running on port 3000
+[2026-05-15 23:14:06] info: Server running on port 3000
+[2026-05-15 23:23:20] info: Server running on port 3000
+[2026-05-15 23:28:59] info: Server running on port 3000
+[2026-05-15 23:29:53] info: User signup successful
+[2026-05-15 23:29:56] info: Server running on port 3000
+[2026-05-15 23:30:19] info: Login successful
+[2026-05-15 23:30:40] info: Login successful
+[2026-05-15 23:31:21] info: Server running on port 3000
+[2026-05-18 12:05:19] info: Server running on port 3000
+[2026-05-18 13:39:22] info: Server running on port 3000
+[2026-05-18 13:40:11] info: Server running on port 3000
+[2026-05-18 13:40:28] info: Server running on port 3000
+[2026-05-18 15:04:51] info: Server running on port 3000
+[2026-05-18 15:37:50] info: Server running on port 3000
+[2026-05-18 15:37:50] info: Connected!
+[2026-05-18 15:38:09] info: Server running on port 3000
+[2026-05-18 15:38:09] info: Connected!
+[2026-05-18 15:38:30] error: User validation failed: email: Path `email` is required.
+[2026-05-18 15:44:18] info: Server running on port 3000
+[2026-05-18 15:44:18] info: Connected!
+[2026-05-18 15:45:05] info: {
+  username: 'mnbvcxz',
+  password: '$2b$10$xGWzYo5fKX6YOGjIzH4Y9.nuGMrKPlXKSyPUwcASc4gUkaCOLO8v6',
+  isDeleted: false,
+  createdBy: null,
+  updatedBy: null,
+  role: 'user',
+  _id: new ObjectId('6a0ae6a9f685c51e0f24fb9b'),
+  createdAt: 2026-05-18T10:15:05.271Z,
+  updatedAt: 2026-05-18T10:15:05.271Z,
+  __v: 0
+}
+[2026-05-18 15:45:05] info: Signup successful
+[2026-05-18 15:46:08] info: Login successful
+[2026-05-18 15:48:52] info: Server running on port 3000
+[2026-05-18 15:48:52] info: Connected!
+[2026-05-18 15:49:35] info: Server running on port 3000
+[2026-05-18 15:49:35] info: Connected!
+[2026-05-18 15:52:50] info: Server running on port 3000
+[2026-05-18 15:52:51] info: Connected!
+[2026-05-18 15:53:20] info: Login successful
+[2026-05-18 15:54:37] info: Login successful
+[2026-05-18 15:56:48] info: Server running on port 3000
+[2026-05-18 15:56:48] info: Connected!
+[2026-05-18 15:57:39] error: E11000 duplicate key error collection: test.users index: email_1 dup key: { email: null }
+[2026-05-18 16:04:02] info: Login successful
+[2026-05-18 16:05:05] info: Login successful
+[2026-05-18 16:09:10] error: E11000 duplicate key error collection: test.users index: email_1 dup key: { email: null }
+[2026-05-18 16:09:13] error: E11000 duplicate key error collection: test.users index: email_1 dup key: { email: null }
+[2026-05-18 16:14:02] info: Server running on port 3000
+[2026-05-18 16:14:03] info: Connected!
+[2026-05-18 16:19:27] info: Server running on port 3000
+[2026-05-18 16:19:27] info: Connected!
+[2026-05-18 16:19:32] info: Server running on port 3000
+[2026-05-18 16:19:32] info: Connected!
+[2026-05-18 19:43:02] info: Server running on port 3000
+[2026-05-18 19:43:02] info: Connected!
+[2026-05-18 19:44:59] info: {
+  username: '711523bcs015',
+  password: '$2b$10$k4w7oAmdloEj8sWlD7q37uelMDn85aFNqvoGlioimpaahdcVlw2j2',
+  isDeleted: false,
+  createdBy: null,
+  updatedBy: null,
+  role: 'user',
+  _id: new ObjectId('6a0b1ee3c013b5469b54f405'),
+  createdAt: 2026-05-18T14:14:59.906Z,
+  updatedAt: 2026-05-18T14:14:59.906Z,
+  __v: 0
+}
+[2026-05-18 19:44:59] info: Signup successful
+[2026-05-18 19:45:31] info: Login successful
+[2026-05-18 19:51:18] info: {
+  username: 'mnbvcxz',
+  password: '$2b$10$sPSKY9qMSMcsyEgm5qTjeuA8PlQuMGqAtVFmLTOt7i9xwvVQZ6QPC',
+  isDeleted: false,
+  createdBy: null,
+  updatedBy: null,
+  role: 'user',
+  _id: new ObjectId('6a0b205ec013b5469b54f406'),
+  createdAt: 2026-05-18T14:21:18.980Z,
+  updatedAt: 2026-05-18T14:21:18.980Z,
+  __v: 0
+}
+[2026-05-18 19:51:18] info: Signup successful
+[2026-05-18 19:51:35] info: Login successful
+[2026-05-18 21:08:22] info: Server running on port 3000
+[2026-05-18 21:08:22] info: Connected!
+[2026-05-18 21:12:47] info: {
+  username: 'DharsiniR',
+  password: '$2b$10$MNmUF07mhn4XjaVYRNkI6u1n7u0L.i.mVK0qSZ03WzYQPKSLNdVBi',
+  isDeleted: false,
+  createdBy: null,
+  updatedBy: null,
+  role: 'user',
+  _id: new ObjectId('6a0b33778a90b2c4509818d6'),
+  createdAt: 2026-05-18T15:42:47.281Z,
+  updatedAt: 2026-05-18T15:42:47.281Z,
+  __v: 0
+}
+[2026-05-18 21:12:47] info: Signup successful
+[2026-05-18 21:13:01] info: Login successful
+[2026-05-18 21:13:24] info: {
+  username: '711523bcs015',
+  password: '$2b$10$m6H7wn2jR03/DjCP5YjKwuWA7FEsspRViIMb5F0a3g1I0FKyTRYbi',
+  isDeleted: false,
+  createdBy: null,
+  updatedBy: null,
+  role: 'user',
+  _id: new ObjectId('6a0b339c8a90b2c4509818d7'),
+  createdAt: 2026-05-18T15:43:24.154Z,
+  updatedAt: 2026-05-18T15:43:24.154Z,
+  __v: 0
+}
+[2026-05-18 21:13:24] info: Signup successful
+[2026-05-18 21:13:40] info: {
+  username: '23bcs015',
+  password: '$2b$10$jrmzXklsevi/.0.zrSUvnumooPaVbRzUMjh0D6C.FLG2TivfN4G3y',
+  isDeleted: false,
+  createdBy: null,
+  updatedBy: null,
+  role: 'user',
+  _id: new ObjectId('6a0b33ac8a90b2c4509818d8'),
+  createdAt: 2026-05-18T15:43:40.584Z,
+  updatedAt: 2026-05-18T15:43:40.584Z,
+  __v: 0
+}
+[2026-05-18 21:13:40] info: Signup successful
+[2026-05-18 21:18:48] info: Login successful
+[2026-05-18 21:19:18] info: {
+  username: 'MongoDB',
+  password: '$2b$10$nKn9UtDYRkTVbrprOZAfIO.aZPrWLKHPCPkDPNbUdJB.VJiDFAPbK',
+  isDeleted: false,
+  createdBy: null,
+  updatedBy: null,
+  role: 'user',
+  _id: new ObjectId('6a0b34fe8a90b2c4509818d9'),
+  createdAt: 2026-05-18T15:49:18.736Z,
+  updatedAt: 2026-05-18T15:49:18.736Z,
+  __v: 0
+}
+[2026-05-18 21:19:18] info: Signup successful
+[2026-05-18 23:05:54] info: Server running on port 3000
+[2026-05-18 23:05:54] info: Connected!
+[2026-05-18 23:06:32] info: {
+  username: 'abcd1234',
+  password: '$2b$10$yMRYqPDpFyx5NxKe.NO4pulYZPF.h6TWVo2.YRgvaq/DJObZtlyXO',
+  isDeleted: false,
+  createdBy: null,
+  updatedBy: null,
+  role: 'user',
+  _id: new ObjectId('6a0b4e207918a050dec566c5'),
+  createdAt: 2026-05-18T17:36:32.376Z,
+  updatedAt: 2026-05-18T17:36:32.376Z,
+  __v: 0
+}
+[2026-05-18 23:06:32] info: Signup successful
+[2026-05-18 23:06:56] info: Login successful
+[2026-05-18 23:21:43] info: Server running on port 3000
+[2026-05-18 23:21:43] info: Connected!
+[2026-05-18 23:22:13] info: {
+  username: '1234abcd',
+  password: '$2b$10$zVpQESKBGZ/xg1lb8bPZ3.VmbIT7YOnTpFv11BU/UxVB.T6vknnIa',
+  isDeleted: false,
+  createdBy: null,
+  updatedBy: null,
+  role: 'user',
+  _id: new ObjectId('6a0b51cd60471890414b74db'),
+  createdAt: 2026-05-18T17:52:13.147Z,
+  updatedAt: 2026-05-18T17:52:13.147Z,
+  __v: 0
+}
+[2026-05-18 23:22:13] info: Signup successful
+[2026-05-18 23:22:31] info: Login successful
+[2026-05-18 23:22:48] info: Login successful
+[2026-05-18 23:23:20] info: Role updated for user 1778729416022
+[2026-05-18 23:23:23] info: Server running on port 3000
+[2026-05-18 23:23:23] info: Connected!
+[2026-05-18 23:33:09] info: {
+  username: '1234567890',
+  password: '$2b$10$u6NmUULK8xU29eA8V3U5YeLB65oN/suExawNYGHueFBVX2kb18deu',
+  isDeleted: false,
+  createdBy: null,
+  updatedBy: null,
+  role: 'user',
+  _id: new ObjectId('6a0b545d629481029174743b'),
+  createdAt: 2026-05-18T18:03:09.716Z,
+  updatedAt: 2026-05-18T18:03:09.716Z,
+  __v: 0
+}
+[2026-05-18 23:33:09] info: Signup successful
+[2026-05-18 23:33:25] info: Login successful
+[2026-05-18 23:33:34] info: Book deleted: 1778737738512
+[2026-05-18 23:33:37] info: Server running on port 3000
+[2026-05-18 23:33:37] info: Connected!
+[2026-05-18 23:33:45] info: Book deleted: 1778729263708
+[2026-05-18 23:33:49] info: Server running on port 3000
+[2026-05-18 23:33:49] info: Connected!
+[2026-05-18 23:41:28] info: Server running on port 3000
+[2026-05-18 23:41:29] info: Connected!
+[2026-05-18 23:41:42] info: Server running on port 3000
+[2026-05-18 23:41:42] info: Connected!
+[2026-05-18 23:42:27] info: Server running on port 3000
+[2026-05-18 23:42:27] info: Connected!
+[2026-05-18 23:45:15] info: Server running on port 3000
+[2026-05-18 23:45:15] info: Connected!
+[2026-05-18 23:46:50] info: Server running on port 3000
+[2026-05-18 23:46:50] info: Connected!
+[2026-05-18 23:47:21] info: Server running on port 3000
+[2026-05-18 23:47:21] info: Connected!
+[2026-05-18 23:48:03] info: Server running on port 3000
+[2026-05-18 23:48:03] info: Connected!
+[2026-05-18 23:54:50] info: Server running on port 3000
+[2026-05-18 23:54:50] info: Connected!
+[2026-05-18 23:56:22] info: Login successful
+[2026-05-18 23:56:44] info: {
+  bookName: 'alchemist',
+  author: 'abc',
+  price: 599,
+  isBorrowed: false,
+  borrowedBy: '',
+  isDeleted: false,
+  _id: new ObjectId('6a0b59e436834ac47d267590'),
+  createdAt: 2026-05-18T18:26:44.415Z,
+  updatedAt: 2026-05-18T18:26:44.415Z,
+  __v: 0
+}
+[2026-05-18 23:57:11] info: {
+  bookName: 'it starts with us',
+  author: 'ch',
+  price: 699,
+  isBorrowed: false,
+  borrowedBy: '',
+  isDeleted: false,
+  _id: new ObjectId('6a0b59ff36834ac47d267591'),
+  createdAt: 2026-05-18T18:27:11.823Z,
+  updatedAt: 2026-05-18T18:27:11.823Z,
+  __v: 0
+}
+[2026-05-18 23:57:40] info: {
+  bookName: 'murder guide',
+  author: 'xyz',
+  price: 799,
+  isBorrowed: false,
+  borrowedBy: '',
+  isDeleted: false,
+  _id: new ObjectId('6a0b5a1c36834ac47d267592'),
+  createdAt: 2026-05-18T18:27:40.284Z,
+  updatedAt: 2026-05-18T18:27:40.284Z,
+  __v: 0
+}
+[2026-05-18 23:57:49] error: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Books"
+[2026-05-18 23:57:57] error: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Books"
+[2026-05-18 23:58:08] error: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Books"
+[2026-05-18 23:58:19] error: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Books"
+[2026-05-19 00:05:03] info: Server running on port 3000
+[2026-05-19 00:05:03] info: Connected!
+[2026-05-19 00:05:24] info: Login successful
+[2026-05-19 00:05:35] info: Book updated: 6a0b59e436834ac47d267590
+[2026-05-19 00:05:40] info: Book deleted: 6a0b59ff36834ac47d267591
+[2026-05-19 00:06:27] info: {
+  bookName: 'ikigai',
+  author: 'xyz',
+  price: 699,
+  isBorrowed: false,
+  borrowedBy: '',
+  isDeleted: false,
+  _id: new ObjectId('6a0b5c2b8b8e329a75d70733'),
+  createdAt: 2026-05-18T18:36:27.897Z,
+  updatedAt: 2026-05-18T18:36:27.897Z,
+  __v: 0
+}
+[2026-05-19 09:35:57] info: Server running on port 3000
+[2026-05-19 09:35:57] info: Connected!
+[2026-05-19 09:37:17] info: Login successful
+[2026-05-19 09:38:40] info: Role updated for user 6a0b4e207918a050dec566c5
+[2026-05-19 12:15:03] info: Server running on port 3000
+[2026-05-19 12:15:03] info: Connected!

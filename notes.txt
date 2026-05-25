@@ -1,0 +1,52 @@
+aggregation 3 types
+1.single purpose aggregation method
+2.aggregation pipeline
+3.map reduce
+  
+1.single purpose aggregation method
+1 count()- count of the document
+2.estimatedDocumentCount()
+3.distinct()
+
+2.aggregation pipeline
+1.match()-direct match
+2.comparison conditions-gt,gte,lt,lte
+        1.$gt-greater than
+        2.$gte-greter than or equal
+        3.$lt-lesser than
+        4.lte=less than equal to 
+        5.ne-not equal
+3.logical conditions
+        1.$and-all condition must match
+        2.$or-any one condition
+        3.$not-negative condition
+        4.$nor-none match
+
+4.array conditions
+        1.$in-value exist in array
+        2.$nin-value not in array
+        3.$all-contain all the values
+        4.$elemMatch-in array object is match or not
+5.regex conditions
+        1.case sensitive
+        2.case insensitive
+
+6.null/exist conditions
+        1.$exist-check the field exist or not
+        2.null-value is null
+
+7.date conditions
+        1.after a Date
+        2.date range
+
+II - GROUPING
+=> summarization
+
+1. $sum - total
+2. $avg - average
+3. $min - minimum
+4. $max - maximum
+5. $count - count documents
+6. $push - creates a new array and push the data
+7. $addToSet - pushes unique values in a array
+

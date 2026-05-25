@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1778560667072,
+    "bookName": "Deep Work",
+    "author": "Cal Newport",
+    "price": 799,
+    "isBorrowed": false,
+    "borrowedBy": "",
+    "createdAt": "2026-05-12T04:37:47.072Z",
+    "updatedAt": "2026-05-15T10:11:29.035Z",
+    "isDeleted": true
+  },
+  {
+    "id": 1778667106084,
+    "bookName": "xyz",
+    "author": "Dharsini",
+    "price": 499,
+    "isBorrowed": false,
+    "borrowedBy": "",
+    "createdAt": "2026-05-13T10:11:46.084Z",
+    "updatedAt": "2026-05-13T10:11:46.084Z",
+    "isDeleted": false
+  },
+  {
+    "id": 1778667305886,
+    "bookName": "Node JS",
+    "author": "Dharsini",
+    "price": 500,
+    "isBorrowed": false,
+    "borrowedBy": "",
+    "createdAt": "2026-05-13T10:15:05.886Z",
+    "updatedAt": "2026-05-14T01:34:04.084Z",
+    "isDeleted": true
+  },
+  {
+    "id": 1778667330574,
+    "bookName": "Node JS",
+    "author": "Dharsini",
+    "price": 500,
+    "isBorrowed": false,
+    "borrowedBy": "",
+    "createdAt": "2026-05-13T10:15:30.574Z",
+    "updatedAt": "2026-05-14T01:33:59.711Z",
+    "isDeleted": true
+  },
+  {
+    "id": 1778667335211,
+    "bookName": "Node JS",
+    "author": "Dharsini",
+    "price": 500,
+    "isBorrowed": false,
+    "borrowedBy": "",
+    "createdAt": "2026-05-13T10:15:35.211Z",
+    "updatedAt": "2026-05-14T01:34:35.223Z",
+    "isDeleted": true
+  },
+  {
+    "id": 1778667371852,
+    "bookName": "adfgh",
+    "author": "zxcvb",
+    "price": 876,
+    "isBorrowed": false,
+    "borrowedBy": "",
+    "createdAt": "2026-05-13T10:16:11.852Z",
+    "updatedAt": "2026-05-14T01:34:26.873Z",
+    "isDeleted": false
+  },
+  {
+    "id": 1778722409976,
+    "bookName": "kjhvcxz",
+    "author": "asdfgh",
+    "price": 123,
+    "isBorrowed": false,
+    "borrowedBy": "",
+    "createdAt": "2026-05-14T01:33:29.976Z",
+    "updatedAt": "2026-05-15T10:11:24.837Z",
+    "isDeleted": true
+  },
+  {
+    "id": 1778729263708,
+    "bookName": "poiuytr",
+    "author": "mnhgtr",
+    "price": 345,
+    "isBorrowed": false,
+    "borrowedBy": "",
+    "createdAt": "2026-05-14T03:27:43.708Z",
+    "updatedAt": "2026-05-18T18:03:45.951Z",
+    "isDeleted": true
+  },
+  {
+    "id": 1778737738512,
+    "bookName": "yugc",
+    "author": "ojn",
+    "price": 864,
+    "isBorrowed": false,
+    "borrowedBy": "",
+    "createdAt": "2026-05-14T05:48:58.512Z",
+    "updatedAt": "2026-05-18T18:03:34.152Z",
+    "isDeleted": true
+  },
+  {
+    "id": 1778839501017,
+    "bookName": "kjhg",
+    "author": "vhuok",
+    "price": 456,
+    "isBorrowed": false,
+    "borrowedBy": "",
+    "createdAt": "2026-05-15T10:05:01.017Z",
+    "updatedAt": "2026-05-15T10:11:53.770Z",
+    "isDeleted": false
+  },
+  {
+    "id": 1778839514851,
+    "bookName": "kjhvcxz",
+    "author": "asdfgh",
+    "price": 345,
+    "isBorrowed": false,
+    "borrowedBy": "",
+    "createdAt": "2026-05-15T10:05:14.851Z",
+    "updatedAt": "2026-05-15T10:11:11.150Z",
+    "isDeleted": true
+  },
+  {
+    "id": 1778839863751,
+    "bookName": "kjhvcxz",
+    "author": "asdfgh",
+    "price": 345,
+    "isBorrowed": false,
+    "borrowedBy": "",
+    "createdAt": "2026-05-15T10:11:03.751Z",
+    "updatedAt": "2026-05-15T10:11:03.751Z",
+    "isDeleted": false
+  }
+]

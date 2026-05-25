@@ -1,0 +1,10 @@
+[2026-05-12 14:45:30] error: Test error log
+[2026-05-12 15:13:39] error: Test error log
+[2026-05-18 15:38:30] error: User validation failed: email: Path `email` is required.
+[2026-05-18 15:57:39] error: E11000 duplicate key error collection: test.users index: email_1 dup key: { email: null }
+[2026-05-18 16:09:10] error: E11000 duplicate key error collection: test.users index: email_1 dup key: { email: null }
+[2026-05-18 16:09:13] error: E11000 duplicate key error collection: test.users index: email_1 dup key: { email: null }
+[2026-05-18 23:57:49] error: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Books"
+[2026-05-18 23:57:57] error: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Books"
+[2026-05-18 23:58:08] error: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Books"
+[2026-05-18 23:58:19] error: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Books"

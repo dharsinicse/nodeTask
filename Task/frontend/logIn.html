@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>logIn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="auth-box">
+        <div class="card">
+            
+            <h1>User Login</h1>
+    
+            <input type="email" id="loginEmail" placeholder="Enter Email">
+            <input type="password" id="loginPassword" placeholder="Enter Password">
+
+            <button onclick="login()">Login</button>
+            <br><br>
+        </div>
+    </div>
+    <script>
+        if (localStorage.getItem("token")) {
+            window.location.href = "index.html";
+        }
+    </script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
